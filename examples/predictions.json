@@ -1,0 +1,73 @@
+[
+    {
+        "input": {
+            "customers": 200,
+            "day_of_week": "Saturday",
+            "is_weekend": 1,
+            "offer": 0,
+            "online_orders": 80,
+            "weather": "Sunny",
+            "special_event": "Festival",
+            "avg_temp_c": 28.0
+        },
+        "predicted_revenue": 180000.0,
+        "description": "Weekend festival with high customer count - expected high revenue"
+    },
+    {
+        "input": {
+            "customers": 150,
+            "day_of_week": "Monday",
+            "is_weekend": 0,
+            "offer": 1,
+            "online_orders": 50,
+            "weather": "Cloudy",
+            "special_event": "None",
+            "avg_temp_c": 25.0
+        },
+        "predicted_revenue": 90000.0,
+        "description": "Weekday with offer - moderate revenue"
+    },
+    {
+        "input": {
+            "customers": 100,
+            "day_of_week": "Wednesday",
+            "is_weekend": 0,
+            "offer": 0,
+            "online_orders": 30,
+            "weather": "Rainy",
+            "special_event": "None",
+            "avg_temp_c": 22.0
+        },
+        "predicted_revenue": 60000.0,
+        "description": "Rainy weekday with low customer count - expected low revenue"
+    },
+    {
+        "input": {
+            "customers": 300,
+            "day_of_week": "Sunday",
+            "is_weekend": 1,
+            "offer": 0,
+            "online_orders": 120,
+            "weather": "Sunny",
+            "special_event": "Holiday",
+            "avg_temp_c": 29.0
+        },
+        "predicted_revenue": 240000.0,
+        "description": "Holiday weekend with very high customer count - expected very high revenue"
+    },
+    {
+        "input": {
+            "customers": 180,
+            "day_of_week": "Friday",
+            "is_weekend": 0,
+            "offer": 1,
+            "online_orders": 70,
+            "weather": "Sunny",
+            "special_event": "Sports",
+            "avg_temp_c": 27.0
+        },
+        "predicted_revenue": 130000.0,
+        "description": "Friday with sports event and offer - good revenue despite offer discount"
+    }
+]
+

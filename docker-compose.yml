@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  smartserve:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: smartserve-app
+    ports:
+      - "8501:8501"
+    volumes:
+      # Mount data directory (persist data between container restarts)
+      - ./data:/app/data
+      # Mount artifacts directory (persist models between container restarts)
+      - ./artifacts:/app/artifacts
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import streamlit; print('OK')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+

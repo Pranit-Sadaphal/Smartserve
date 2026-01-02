@@ -1,0 +1,7 @@
+Quick Command to Start SmartServe App:
+
+cd "C:\Users\prani\onedrive2\OneDrive\Desktop\SmartServe" && python -m streamlit run app.py
+
+Or simply double-click: run_app.bat
+
+
